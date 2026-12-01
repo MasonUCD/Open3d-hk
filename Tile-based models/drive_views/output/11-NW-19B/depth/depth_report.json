@@ -1,0 +1,116 @@
+{
+ "tile": "11-NW-19B",
+ "source": "individualised_mesh",
+ "geometry": {
+  "mesh": true,
+  "mesh_vertices": 531202,
+  "mesh_triangles": 1024884,
+  "mesh_cache": "E:\\3D-Visualisation-Map\\Tile-based models\\drive_views\\output\\11-NW-19B\\depth\\tile_mesh.ply",
+  "point_cloud": null,
+  "points_available": 0,
+  "points_after_ground_filter": 0,
+  "points_used": 0
+ },
+ "z_offset_m": 0.0,
+ "depth_definition": "camera-space z depth (metres along the forward axis)",
+ "camera": {
+  "fov_deg": 60.0,
+  "fov_axis": "horizontal",
+  "near_m": 0.3,
+  "far_m": 400.0,
+  "right_offset_m": 0.35,
+  "eye_height_m": 1.5
+ },
+ "render_resolution": [
+  960,
+  540
+ ],
+ "video_resolution": [
+  1920,
+  1080
+ ],
+ "settings": {
+  "near_radius_m": 120.0,
+  "corridor_radius_m": 350.0,
+  "fill_radius_px": 15.0,
+  "smooth": 7,
+  "sky_threshold": 8
+ },
+ "depth_png": {
+  "resolution": [
+   960,
+   540
+  ],
+  "scale": "native",
+  "encoding": "0 = no data; 1..65535 = encode_min + (code - 1) * scale_m",
+  "encode_min_m": 0.0,
+  "encode_max_m": 300.0,
+  "scale_m": 0.004577776421399579
+ },
+ "views": {
+  "front": {
+   "frames": 802,
+   "fps": 60.0,
+   "source_video": "original\\01_front.mp4",
+   "mean_depth_coverage": 0.9817521132546716,
+   "mean_depth_m": 23.81377628259825,
+   "mean_ground_fill_fraction": 0.0,
+   "outputs": {
+    "depth": "depth/front_depth.mp4",
+    "rgbd": "depth/front_rgbd.mp4",
+    "overlay": "depth/front_overlay.mp4",
+    "frames_png": "depth/frames/front/"
+   }
+  },
+  "rear": {
+   "frames": 802,
+   "fps": 60.0,
+   "source_video": "original\\02_rear.mp4",
+   "mean_depth_coverage": 0.9513317352837024,
+   "mean_depth_m": 21.961499988289546,
+   "mean_ground_fill_fraction": 4.4915681475323965e-05,
+   "outputs": {
+    "depth": "depth/rear_depth.mp4",
+    "rgbd": "depth/rear_rgbd.mp4",
+    "overlay": "depth/rear_overlay.mp4",
+    "frames_png": "depth/frames/rear/"
+   }
+  },
+  "left": {
+   "frames": 802,
+   "fps": 60.0,
+   "source_video": "original\\03_left.mp4",
+   "mean_depth_coverage": 0.9918119463109198,
+   "mean_depth_m": 9.312549068446172,
+   "mean_ground_fill_fraction": 5.294681890951635e-05,
+   "outputs": {
+    "depth": "depth/left_depth.mp4",
+    "rgbd": "depth/left_rgbd.mp4",
+    "overlay": "depth/left_overlay.mp4",
+    "frames_png": "depth/frames/left/"
+   }
+  },
+  "right": {
+   "frames": 802,
+   "fps": 60.0,
+   "source_video": "original\\04_right.mp4",
+   "mean_depth_coverage": 0.9980261826144522,
+   "mean_depth_m": 9.303219886789298,
+   "mean_ground_fill_fraction": 0.0,
+   "outputs": {
+    "depth": "depth/right_depth.mp4",
+    "rgbd": "depth/right_rgbd.mp4",
+    "overlay": "depth/right_overlay.mp4",
+    "frames_png": "depth/frames/right/"
+   }
+  }
+ },
+ "elapsed_s": 1068.1,
+ "notes": [
+  "Depth is rendered with Open3D ray casting (mesh) or a z-buffer (point cloud), not from Cesium.",
+  "The default geometry is the dense Individualised mesh that backs the labelled point cloud.",
+  "Point-cloud mode remains available with --source pointcloud.",
+  "Gaps are inpainted, and large below-horizon gaps use a locally fitted road plane.",
+  "Sky (black pixels connected to the top of the video) is left without depth (PNG code 0)."
+ ]
+}

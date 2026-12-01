@@ -1,0 +1,73 @@
+{
+ "tile": "11-NW-19B",
+ "road": "西洋菜南街 Sai Yeung Choi Street South",
+ "apex_east": 835499.464,
+ "apex_north": 820345.4459,
+ "radius_m": 9.67,
+ "camera": {
+  "mount": "driver seat, right-hand drive",
+  "right_offset_m": 0.35,
+  "eye_height_m": 1.5,
+  "front_rear_pitch_deg": -4.0,
+  "side_yaw_deg": 65.0,
+  "side_pitch_deg": -8.0,
+  "fov_deg": 60.0,
+  "fov_axis": "horizontal",
+  "vertical_offset_m": 0.0
+ },
+ "drive_start_s": 18.0,
+ "drive_end_s": 125.0,
+ "speed_mps": 8.0,
+ "fps": 60,
+ "originals": [
+  {
+   "file": "original/01_front.mp4",
+   "view": "front",
+   "yaw_offset_deg": 0.0,
+   "pitch_deg": -4.0,
+   "frames": 802,
+   "fps": 60,
+   "width": 1920,
+   "height": 1080,
+   "size_mb": 44.0,
+   "render_seconds": 327.1
+  },
+  {
+   "file": "original/02_rear.mp4",
+   "view": "rear",
+   "yaw_offset_deg": 180.0,
+   "pitch_deg": -4.0,
+   "frames": 802,
+   "fps": 60,
+   "width": 1920,
+   "height": 1080,
+   "size_mb": 38.2,
+   "render_seconds": 314.6
+  },
+  {
+   "file": "original/03_left.mp4",
+   "view": "left",
+   "yaw_offset_deg": -65.0,
+   "pitch_deg": -8.0,
+   "frames": 802,
+   "fps": 60,
+   "width": 1920,
+   "height": 1080,
+   "size_mb": 31.8,
+   "render_seconds": 334.2
+  },
+  {
+   "file": "original/04_right.mp4",
+   "view": "right",
+   "yaw_offset_deg": 65.0,
+   "pitch_deg": -8.0,
+   "frames": 802,
+   "fps": 60,
+   "width": 1920,
+   "height": 1080,
+   "size_mb": 21.4,
+   "render_seconds": 311.2
+  }
+ ],
+ "vertical_offset_m": 0.0
+}
